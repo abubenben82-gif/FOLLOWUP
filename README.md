@@ -1,0 +1,2 @@
+# FOLLOWUP
+Penambah followed private 
